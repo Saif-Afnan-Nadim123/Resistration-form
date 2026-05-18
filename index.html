@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Registration Form</h1>
+            <p>Please fill out this form with the required information</p>
+        <form action="#">
+            <fieldset>
+                <label for="name">Enter Your First Name: <input id="name" type="text" placeholder="Enter your name" name="name"></label>
+                <label for="lname">Enter Your last Name: <input id="lname" type="text" placeholder="Enter your last name" name="lname"></label>
+                <label for="email">Enter Your Email: <input id="email" type="email" placeholder="Enter your email" name="email"></label>
+                <label for="password">Enter Your Password: <input id="password" type="password" placeholder="Enter your password" name="password"></label>
+
+            </fieldset>
+            <fieldset class="account-type">
+                <legend>Account type (required)</legend>
+                <label for="personal">
+                    <input type="radio" id="personal" name="account-type" value="personal">
+                    <span>Personal</span>
+                </label>
+                <label for="business">
+                    <input type="radio" id="business" name="account-type" value="business">
+                    <span>Business</span>
+                </label>
+
+            </fieldset>
+            <fieldset>
+               <label for="profile-picture">Upload a profile picture: <input type="file" id="profile-picture" name="profile-picture"></label> 
+               <label for="age">Input your age (years): <input id="age" name="age" type="number" min="13" max="100"></label>
+               <label for="refer">How did you hear about us?
+                <select id="refer">
+                    <option value="select">Select One</option>
+                    <option value="friend">Friend</option>
+                    <option value="advertisement">Advertisement</option>
+                    <option value="social_media">Social Media</option>
+                    <option value="other">Other</option>
+
+                </select>
+
+               </label>
+               <label for="textarea">Additional Information:</label>
+               <textarea id="textarea" name="textarea" rows="3" cols="30" placeholder="I like coding on the beach..."></textarea>
+               </label>
+               <a href="#">Read Privacy Policy</a>
+               <label for="terms">
+                <input class="inline" type="radio"> I agree to the terms and conditions
+               </label>
+                <button type="submit">Submit</button>
+
+
+            </fieldset>
+
+
+        </form>
+</body>
+</html>
